@@ -20,6 +20,7 @@ The AI runs on the phone. Camera images never leave it.
 ![Kotlin](https://img.shields.io/badge/Kotlin-Jetpack_Compose-7F52FF?logo=kotlin&logoColor=white&labelColor=0A100D)
 ![AI](https://img.shields.io/badge/AI-YOLOX_on_LiteRT-FF6F00?labelColor=0A100D)
 ![Languages](https://img.shields.io/badge/languages-20-29B6F6?labelColor=0A100D)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-29B6F6?labelColor=0A100D)](LICENSE)
 ![Price](https://img.shields.io/badge/price-free,_no_account-F4F7F2?labelColor=0A100D)
 
 <br>
@@ -32,7 +33,7 @@ The AI runs on the phone. Camera images never leave it.
 
 ## Contents
 
-[What it does](#what-it-does) · [Screens](#screens) · [Install](#install) · [How to use it](#how-to-use-it) · [How it works](#how-it-works) · [Performance](#performance) · [Limits](#limits) · [Build from source](#build-from-source) · [Privacy](#privacy) · [FAQ](#faq) · [Credits](#credits)
+[What it does](#what-it-does) · [Screens](#screens) · [Install](#install) · [How to use it](#how-to-use-it) · [How it works](#how-it-works) · [Performance](#performance) · [Limits](#limits) · [Build from source](#build-from-source) · [Privacy](#privacy) · [FAQ](#faq) · [Credits](#credits) · [License](#license)
 
 ## What it does
 
@@ -207,7 +208,7 @@ It is distributed as an APK for now. Android may warn you about installing from 
 <details>
 <summary><b>Is the source code here?</b></summary>
 <br>
-Yes, the whole app is in this repository. See <a href="#build-from-source">Build from source</a>. No open-source licence has been chosen for the app’s own code yet, so ask before you reuse it.
+Yes, the whole app is in this repository. See <a href="#build-from-source">Build from source</a>. It is open source under the <a href="LICENSE">AGPL-3.0</a>.
 </details>
 
 <details>
@@ -233,6 +234,14 @@ SHA-256 of LiveFootball.apk 2.2:
 - Football clips in the demo: [Mixkit](https://mixkit.co/free-stock-video/), Mixkit Stock Video Free License
 
 Team and league names and badges belong to their owners. Live Football is independent and is not made or endorsed by them.
+
+## License
+
+Copyright (C) 2026 JeaxTech
+
+Live Football is free software under the [GNU Affero General Public License v3.0](LICENSE). You may use, study, change and share it. If you distribute a changed version, or let people use it over a network, you must offer them its source code under the same licence.
+
+YOLOX and Barlow keep their own licences, in [`licenses/`](licenses).
 
 <div align="center">
 <br>
