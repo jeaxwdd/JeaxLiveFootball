@@ -32,7 +32,7 @@ The AI runs on the phone. Camera images never leave it.
 
 ## Contents
 
-[What it does](#what-it-does) · [Screens](#screens) · [Install](#install) · [How to use it](#how-to-use-it) · [How it works](#how-it-works) · [Performance](#performance) · [Limits](#limits) · [Privacy](#privacy) · [FAQ](#faq) · [Credits](#credits)
+[What it does](#what-it-does) · [Screens](#screens) · [Install](#install) · [How to use it](#how-to-use-it) · [How it works](#how-it-works) · [Performance](#performance) · [Limits](#limits) · [Build from source](#build-from-source) · [Privacy](#privacy) · [FAQ](#faq) · [Credits](#credits)
 
 ## What it does
 
@@ -157,6 +157,32 @@ Live Football is an aid, not a certified refereeing system.
 - Teams with similar kits can be mixed up.
 - Screen recordings have no sound.
 
+## Build from source
+
+You need JDK 17 or later and the Android SDK (platform 36). The models are in the repository.
+
+```bash
+git clone https://github.com/jeaxwdd/JeaxLiveFootball.git
+cd JeaxLiveFootball
+./gradlew :app:assembleRelease        # app/build/outputs/apk/release/app-release.apk
+./gradlew :app:testDebugUnitTest      # tests for tracking, flow and landing maths
+```
+
+Set `ANDROID_HOME`, or write `sdk.dir=...` in `local.properties`. The build is signed with your own debug key, so uninstall the released app before you install your build.
+
+| File | Job |
+|---|---|
+| `Vision.kt` | Loads YOLOX on LiteRT and reads players and the ball from a frame |
+| `Flow.kt` | Optical flow, camera motion, and the search for a small moving ball |
+| `Tracker.kt` | Players, teams, ball, possession |
+| `Geo.kt` | Pitch geometry and the ballistic fit for the landing spot |
+| `Engine.kt` | Connects camera, sensors, detector and tracker; keeps the replay |
+| `ArView.kt` | Draws the markers, the radar and the landing pole |
+| `Foot.kt`, `FootUi.kt`, `Alerts.kt` | Match centre and goal alerts |
+| `Sim.kt` | The simulated demo match |
+
+All of them are in `app/src/main/java/com/hakemgozu/app/`. Code comments are in Turkish.
+
 ## Privacy
 
 - Camera images and videos are processed on the phone and are never uploaded.
@@ -181,7 +207,7 @@ It is distributed as an APK for now. Android may warn you about installing from 
 <details>
 <summary><b>Is the source code here?</b></summary>
 <br>
-Not at the moment. This page has the description, the media and the APK.
+Yes, the whole app is in this repository. See <a href="#build-from-source">Build from source</a>. No open-source licence has been chosen for the app’s own code yet, so ask before you reuse it.
 </details>
 
 <details>
@@ -200,9 +226,9 @@ SHA-256 of LiveFootball.apk 2.2:
 
 ## Credits
 
-- Detector: [YOLOX](https://github.com/Megvii-BaseDetection/YOLOX) by Megvii, Apache-2.0
+- Detector: [YOLOX](https://github.com/Megvii-BaseDetection/YOLOX) by Megvii, [Apache-2.0](licenses/YOLOX-Apache-2.0.txt); converted to LiteRT format
 - Runtime: [LiteRT](https://ai.google.dev/edge/litert) by Google, Apache-2.0
-- Font: [Barlow](https://github.com/jpt/barlow), SIL Open Font License 1.1
+- Font: [Barlow](https://github.com/jpt/barlow), [SIL Open Font License 1.1](licenses/Barlow-OFL-1.1.txt)
 - Match data: Mackolik, ESPN, TFF and OpenLigaDB
 - Football clips in the demo: [Mixkit](https://mixkit.co/free-stock-video/), Mixkit Stock Video Free License
 

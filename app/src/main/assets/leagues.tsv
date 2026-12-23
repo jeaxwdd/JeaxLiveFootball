@@ -1,0 +1,735 @@
+fifa.world	FIFA World Cup		606	4	1	0	
+fifa.wwc	FIFA Women's World Cup		795	60	1	0	
+uefa.champions	UEFA Champions League		775	2	1	0	13863
+eng.1	English Premier League	eng	700	23	1	0	24
+esp.1	Spanish LALIGA	ES	740	15	1	0	20
+usa.1	MLS	US	770	19	1	0	13945,5243,5244
+usa.nwsl	NWSL	US	8301	2323	1	0	
+uefa.europa	UEFA Europa League		776	2310	1	0	13868
+uefa.europa.conf	UEFA Conference League		20296	20296	1	0	13876
+eng.league_cup	English Carabao Cup	eng	3920	41	0	0	2861
+concacaf.nations.league	Concacaf Nations League		19267	2406	1	0	
+uefa.nations	UEFA Nations League		2395	2395	1	0	
+ger.1	German Bundesliga	DE	720	10	1	0	3
+ita.1	Italian Serie A	IT	730	12	1	0	15
+mex.1	Mexican Liga BBVA MX	MX	760	22	1	0	116,6148,6149,6150
+fifa.intercontinental_cup	FIFA Intercontinental Cup		22902		0	0	
+fifa.friendly	International Friendly		3922	53	0	0	
+concacaf.leagues.cup	Leagues Cup		19425	2410	1	0	
+campeones.cup	Campeones Cup		18771		0	0	
+usa.nwsl.cup	NWSL Challenge Cup	US	19868	2445	0	0	
+fifa.shebelieves	HerLENS Cup		19728		1	0	
+uefa.wchampions	UEFA Women's Champions League		19483	2408	1	0	14312
+eng.w.1	English Women's Super League	eng	8097	2314	1	0	6816
+fra.1	French Ligue 1	FR	710	9	1	0	5
+eng.fa	English FA Cup	eng	3918	40	0	0	2603
+esp.copa_del_rey	Spanish Copa del Rey	ES	3951	80	0	0	2657,10898
+ger.dfb_pokal	German Cup	DE	3954	2061	0	0	2582
+ita.coppa_italia	Coppa Italia	IT	3956	2192	0	0	2611
+fra.coupe_de_france	Coupe de France	FR	3952	182	0	0	2595,12234
+ned.1	Dutch Eredivisie	NL	725	11	1	0	17
+esp.super_cup	Spanish Supercopa	ES	8102	431	0	0	
+ita.super_cup	Italian Supercoppa	IT	8103		0	0	
+fra.super_cup	French Trophee des Champions	FR	8357		0	0	
+ger.playoff.relegation	German Bundesliga Promotion/Relegation Playoff	DE	8304		0	0	
+ger.super_cup	German Supercup	DE	8101		0	0	
+eng.2	English League Championship	eng	3914	24	1	0	25
+eng.charity	English FA Community Shield	eng	5329		0	0	
+eng.w.promotion.relegation	English Women's Super League Promotion/Relegation Playoff	eng	24405		0	0	
+concacaf.womens.championship	Concacaf W Championship		18969	18969	0	0	
+fifa.wworldq.uefa	FIFA Women's World Cup Qualifying - UEFA		20649		1	0	7514
+fifa.friendly.w	Women's International Friendly		3923	70	0	0	14570
+usa.open	U.S. Open Cup	US	5337	69	0	0	
+conmebol.libertadores	CONMEBOL Libertadores		783	58	1	0	
+concacaf.champions	Concacaf Champions Cup		5699	2298	0	0	
+fifa.worldq.uefa	FIFA World Cup Qualifying - UEFA		786	67	1	0	
+fifa.wcq.ply	FIFA World Cup Qualifying - Playoff Tournament		23449		0	0	
+fifa.worldq.concacaf	FIFA World Cup Qualifying - Concacaf		788	64	1	0	
+fifa.worldq.afc	FIFA World Cup Qualifying - AFC		789	62	1	0	
+fifa.worldq.caf	FIFA World Cup Qualifying - CAF		790	63	1	0	
+fifa.worldq.conmebol	FIFA World Cup Qualifying - CONMEBOL		787	65	1	0	
+fifa.worldq.ofc	FIFA World Cup Qualifying - OFC		792	66	1	0	
+fifa.wwcq.ply	FIFA Women's World Cup Qualifying - Playoff Tournament		21211		1	0	
+uefa.w.nations	UEFA Women's Nations League		23088		1	0	
+usa.w.usl.1	USL Super League	US	23633		1	0	
+uefa.champions_qual	UEFA Champions League Qualifying		19874		0	0	
+uefa.wchampions_qual	UEFA Women's Champions League Qualifying		24458		0	0	
+eng.w.fa	English Women's FA Cup	eng	20226		0	0	6794
+eng.w.league_cup	English WSL Players Cup	eng	23390		1	0	
+esp.w.1	Spanish Liga F	ES	20956		1	0	
+esp.copa_de_la_reina	Spanish Copa de la Reina	ES	20381		0	0	
+fra.w.1	French Première Ligue	FR	20955		1	0	6007
+fifa.w.champions_cup	FIFA Women's Champions Cup		24081		0	0	
+ned.cup	Dutch KNVB Beker	NL	3957	2196	0	0	2631
+sco.1	Scottish Premiership	sco	735	45	1	0	26
+sco.tennents	Scottish Cup	sco	3959		0	0	2671
+sco.cis	Scottish League Cup	sco	5330		1	0	
+aus.1	Australian A-League Men	AU	3906	1308	1	0	638
+aus.w.1	Australian A-League Women	AU	18992	2402	1	0	7098
+ksa.1	Saudi Pro League	SA	21231	2488	1	0	644
+ksa.kings.cup	Saudi King's Cup	SA	22057		0	0	
+por.1	Portuguese Primeira Liga	PT	715	14	1	0	19
+por.taca.portugal	Taca de Portugal	PT	20922		0	0	2770,11878
+tur.1	Turkish Super Lig	TR	3946	18	1	0	1
+caf.nations	Africa Cup of Nations		3908	76	1	0	
+afc.champions	AFC Champions League Elite		3902	2200	1	0	13900,13901
+caf.nations_qual	Africa Cup of Nations Qualifying		8315		1	0	
+afc.cup	AFC Champions League Two		2466	2243	1	0	1333,1334,1331,1332,1330,1337,1336,1335
+fifa.cwc	FIFA Club World Cup		5501	1932	1	0	
+fifa.olympics	Men's Olympic Soccer Tournament		3924	71	1	0	
+fifa.w.olympics	Women's Olympic Soccer Tournament		3925	84	1	0	
+concacaf.gold	Concacaf Gold Cup		4004	59	1	0	
+concacaf.gold_qual	Concacaf Gold Cup Qualifying		19778		0	0	
+concacaf.w.gold	Concacaf W Gold Cup		22060		1	0	
+concacaf.confederations_playoff	Concacaf Cup		8360		0	0	
+concacaf.w.champions_cup	Concacaf W Champions Cup		22946		1	0	
+uefa.euro	UEFA European Championship		781	74	1	0	
+uefa.euroq	UEFA European Championship Qualifying		3947	56	1	0	
+uefa.weuro	UEFA Women's European Championship		17915	2381	1	0	
+uefa.euro_u21	UEFA European Under-21 Championship		5693	2284	1	0	
+uefa.super_cup	UEFA Super Cup		5462	1272	0	0	
+conmebol.america	Copa América		780	83	1	0	
+conmebol.america.femenina	Copa América Femenina		20703		1	0	
+usa.usl.1	USL Championship	US	4002	2292	1	0	
+usa.usl.l1	USL League One	US	19915	2452	1	0	
+usa.usl.l1.cup	USL Cup	US	22059		1	0	
+mex.2	Mexican Liga de Expansión MX	MX	3932	2306	1	0	
+mex.w.1	Mexican Liga BBVA MX Femenil	MX	23541		1	0	11009,11010
+global.finalissima	CONMEBOL-UEFA Cup of Champions		20704		0	0	
+global.u20.intercontinental_cup	CONMEBOL-UEFA U20 Intercontinental Cup		22781		0	0	
+global.w.finalissima	CONMEBOL-UEFA Women's Cup of Champions		21191		0	0	
+fifa.world.u20	FIFA Under-20 World Cup		5694	2285	1	0	
+afc.asian.cup	AFC Asian Cup		20219	2243	1	0	
+afc.w.asian.cup	AFC Women's Asian Cup		23537		1	0	
+afc.cupq	AFC Asian Cup Qualifiers		5662	2246	1	0	
+aff.championship	ASEAN Championship		5672	2261	1	0	
+caf.w.nations	Women's Africa Cup of Nations		23523		1	0	
+caf.championship	African Nations Championship		8365		1	0	
+can.w.nsl	Northern Super League	CA	23286		1	0	
+uefa.europa_qual	UEFA Europa League Qualifying		19887		0	0	
+uefa.europa.conf_qual	UEFA Conference League Qualifying		20221		0	0	
+uefa.w.europa	UEFA Women's Europa Cup		24079		0	0	
+afc.champions_qual	AFC Champions League Elite Qualifying		24452		0	0	
+afc.cup_qual	AFC Champions League Two Qualifying		24455		0	0	
+club.friendly	Club Friendly		19834		0	0	424
+nonfifa	Non-FIFA Friendly		19725		0	0	
+rus.1	Russian Premier League	RU	3939	106	1	0	77
+rus.1.promotion.relegation	Russian Premier League Relegation/Promotion Playoffs	RU	20731		0	0	
+bel.1	Belgian Pro League	BE	3901	6	1	0	9
+bel.promotion.relegation	Belgian Pro League Promotion/Relegation Playoffs	BE	20116		0	0	
+esp.2	Spanish LALIGA 2	ES	3921	107	1	0	21
+ger.2	German 2. Bundesliga	DE	3927	97	1	0	4
+ita.2	Italian Serie B	IT	3931	99	1	0	16
+fra.1.promotion.relegation	French Ligue 1 Promotion/Relegation Playoffs	FR	20159		0	0	
+fra.2	French Ligue 2	FR	3926	96	1	0	6
+por.1.promotion.relegation	Portuguese Primeira Liga Promotion/Relegation Playoffs	PT	20186		0	0	
+aut.1	Austrian Bundesliga	AT	3907	5	1	0	7
+gre.1	Greek Super League	GR	3955	98	1	0	14
+chn.1	Chinese Super League	CN	8376	2350	1	0	
+global.club_challenge	CONMEBOL-UEFA Club Challenge		21597		0	0	
+ned.supercup	Dutch Johan Cruyff Shield	NL	10749		0	0	
+global.pinatar_cup	Pinatar Cup		20571		1	0	
+friendly.emirates_cup	Emirates Cup		11108		0	0	
+esp.joan_gamper	Trofeo Joan Gamper	ES	17929		0	0	
+jpn.world_challenge	Japanese J.League World Challenge	JP	17931		0	0	
+global.arnold.clark_cup	Arnold Clark Cup		20566		1	0	
+fifa.conmebol.olympicsq	CONMEBOL Pre-Olympic Tournament		19727	19727	1	0	
+fifa.concacaf.olympicsq	Men's Olympic Qualifying Playoff		19831		1	0	
+fifa.w.concacaf.olympicsq	Concacaf Women's Olympic Qualifying		5342		1	0	
+fifa.world.u17	FIFA Under-17 World Cup		5697	2288	1	0	2201,14194,14190,14337,1501,1500
+fifa.wworld.u17	FIFA Under-17 Women's World Cup		20865		1	0	
+uefa.euro_u21_qual	UEFA European Under-21 Championship Qualifying		20114		1	0	
+uefa.euro.u19	UEFA European Under-19 Championship		5698	2297	1	0	
+fifa.friendly_u21	Under-21 International Friendly		20132		0	0	
+ger.2.promotion.relegation	German Bundesliga 2. Promotion/Relegation Playoffs	DE	19871		0	0	
+eng.trophy	English EFL Trophy	eng	18481	42	1	0	2851
+eng.3	English League One	eng	3915	25	1	0	104,2178
+eng.4	English League Two	eng	3916	26	1	0	105
+eng.5	English National League	eng	3917		1	0	414,2175
+eng.fa_qual	English FA Cup Qualifying	eng	23480		0	0	
+sco.1.promotion.relegation	Scottish Premiership Promotion/Relegation Playoffs	sco	20133		0	0	
+sco.2	Scottish Championship	sco	3940		1	0	106
+sco.2.promotion.relegation	Scottish Championship Promotion/Relegation Playoffs	sco	20134		0	0	
+sco.challenge	Scottish League Challenge Cup	sco	5331		1	0	9989
+sco.tennents_qual	Scottish Cup Qualifying	sco	24457		0	0	
+ned.playoff.relegation	Dutch Eredivisie Promotion/Relegation Playoffs	NL	8305		0	0	
+ned.2	Dutch Keuken Kampioen Divisie	NL	3933	105	1	0	120
+ned.3.promotion.relegation	Dutch Tweede Divisie Promotion/Relegation Playoffs	NL	20798		0	0	
+ned.w.knvb_cup	Dutch KNVB Beker Vrouwen	NL	20115		0	0	8273
+ned.w.1	Dutch Vrouwen Eredivisie	NL	19945	2453	1	0	6103
+swe.1	Swedish Allsvenskan	SE	3945	16	1	0	22
+swe.1.promotion.relegation	Swedish Allsvenskan Promotion/Relegation Playoffs	SE	19968		0	0	123,14743
+den.1	Danish Superliga	DK	3913		1	0	12
+nor.1.promotion.relegation	Norwegian Eliteserien Promotion/Relegation Playoffs	NO	19989		0	0	
+nor.1	Norwegian Eliteserien	NO	3960		1	0	18
+conmebol.sudamericana	CONMEBOL Sudamericana		5454	1208	1	0	
+conmebol.recopa	CONMEBOL Recopa		8333	2335	0	0	
+arg.1	Argentine Liga Profesional de Fútbol	AR	745	1	1	0	14347,13473,13481
+arg.copa	Copa Argentina	AR	8107	2320	0	0	
+arg.copa_de_la_superliga	Argentine Copa de la Superliga	AR	19264	2407	1	0	
+arg.trofeo_de_la_campeones	Argentine Trofeo de Campeones	AR	19705		0	0	
+arg.2	Argentine Nacional B	AR	3903	2294	1	0	12206,9092,6852
+arg.supercopa	Argentine Supercopa	AR	8346	2343	0	0	
+arg.supercopa.internacional	Argentine Supercopa Internacional	AR	23348		0	0	
+arg.3	Argentine Primera B	AR	3904	2308	1	0	6863,6857,2264
+bra.supercopa_do_brazil	Brazilian Supercopa Rei	BR	19721		0	0	
+bra.1	Brazilian Serie A	BR	630	85	1	0	83
+bra.2	Brazilian Serie B	BR	4007	2299	1	0	14728
+bra.copa_do_brazil	Copa do Brasil	BR	8306	528	0	0	
+bra.camp.carioca	Brazilian Campeonato Carioca	BR	2265	2265	1	0	
+bra.camp.paulista	Brazilian Campeonato Paulista	BR	8207	2322	1	0	
+bra.camp.gaucho	Brazilian Campeonato Gaucho	BR	2272	2272	1	0	
+bra.camp.mineiro	Brazilian Campeonato Mineiro	BR	10872	2360	1	0	
+chi.super_cup	Chilean Supercopa	CL	8364		0	0	
+chi.1	Chilean Primera División	CL	640	86	1	0	5210
+chi.1.promotion.relegation	Chilean Primera División Promotion/Relegation Playoffs	CL	20524		0	0	
+chi.copa_chi	Copa Chile	CL	8312	2331	1	0	3972
+uru.1	Liga AUF Uruguaya	UY	680	1592	1	0	707,3464
+uru.2	Segunda División de Uruguay	UY	3948		1	0	
+col.superliga	Colombian Superliga	CO	19112	https://a.espncdn.com/i/leaguelogos/soccer/500-dark/2405	0	0	
+col.1	Colombian Primera A	CO	650	1543	1	0	11816,11817,843
+col.copa	Copa Colombia	CO	8313	2332	1	0	3134
+per.1	Peruvian Liga 1	PE	670	1813	1	0	602,9120,1810
+par.1	Paraguayan Primera División	PY	3934	1892	1	0	445
+par.1.supercopa	Paraguayan Supercopa	PY	20526		0	0	
+ecu.1	LigaPro Ecuador	EC	660	1944	1	0	14310,14309
+ven.1	Venezuelan Primera División	VE	3949	1947	1	0	13951,782
+bol.ply.rel	Bolivian Liga Profesional Promotion/Relegation Playoffs	BO	20525		0	0	12611
+bol.copa	Copa Bolivia	BO	23284		1	0	
+bol.1	Bolivian Liga Profesional	BO	620	1949	1	0	12239
+jpn.1	Japanese J.League	JP	750	2199	1	0	502
+mex.campeon	Mexican Campeon de Campeones	MX	17893		0	0	
+concacaf.central.american.cup	Concacaf Central American Cup		22947		1	0	13471
+concacaf.champions_cup	CONCACAF Champions Cup		5692		0	0	
+concacaf.u23	CONCACAF U23 Tournament		3911		1	0	
+hon.1	Honduran Liga Nacional	HN	3929	2247	1	0	1024,14747,7624,1058
+crc.1	Costa Rican Primera Division	CR	4005	2245	1	0	790,7666,682
+gua.1	Guatemalan Liga Nacional	GT	3928	2248	1	0	599,14748,2556,2570
+slv.1	Salvadoran Primera Division	SV	3943	2244	1	0	806,14741,7693
+fifa.intercontinental.cup	Intercontinental Cup (India)		782		1	0	
+afc.saff.championship	SAFF Championship		18914		1	0	
+chn.1.promotion.relegation	Chinese Super League Promotion/Relegation Playoffs	CN	19948		0	0	
+ind.1	Indian Super League	IN	8316	2334	1	0	6989
+ind.2	Indian Football League	IN	18505		1	0	708
+global.gulf_cup	Arabian Gulf Cup		23107		1	0	
+caf.cosafa	COSAFA Cup		20220		1	0	
+caf.champions	CAF Champions League		2391	2391	1	0	1414,1413,10532,10531
+caf.confed	CAF Confederation Cup		18000		1	0	12521,2370,10533,2369,10534
+rsa.1	South African Premiership	ZA	3937		1	0	597
+usa.ncaa.m.1	NCAA Men's Soccer	US	5487	https://a.espncdn.com/combiner/i?img=/redesign/assets/img/icons/sports-soccer-solid	0	0	
+usa.ncaa.w.1	NCAA Women's Soccer	US	5499	https://a.espncdn.com/combiner/i?img=/redesign/assets/img/icons/sports-soccer-solid	0	0	
+o:nofvon	NOFV-Oberliga Nord	DE			1	0	
+o:nofvos	NOFV-Oberliga Süd	DE			1	0	
+o:OL1	Oberliga Niederrhein	DE			1	0	
+o:OH	Oberliga Hessen	DE			1	0	
+o:rlno	Regionalliga Nordost	DE			1	0	
+o:rln	Regionalliga Nord	DE			1	0	
+o:regio-bayern	Regionalliga Bayern	DE			1	0	
+o:bl3	3. Liga	DE			1	0	
+k:2173	Ulusal Lig N / S Kuzey	eng			0	0	
+k:12449	Non League Premier Güney Merkez	eng			0	0	
+k:2179	Non League Premier Güney	eng			0	0	
+k:2177	Non League Premier Isthmian	eng			0	0	
+k:10327	Süper Lig	ID			0	0	
+k:1759	Ulusal Futbol Ligi	RW			0	0	
+k:1096	NPFL	NG			0	0	
+k:4872	2.Lig	TH			0	0	
+k:1738	Premier Lig	KE			0	0	
+k:13411	2. Lig	EG			0	0	
+k:10729	Primavera Şampiyonası 1	IT			0	0	
+k:10849	Süper Lig	KE			0	0	
+k:4834	Premier Lig	UG			0	0	
+k:4890	2.Lig Grup B	SA			0	0	
+k:4887	1.Lig	SA			0	0	
+k:14497	U21 Elit Lig	SA			0	0	
+k:2191	Premier Lig	ET			0	0	
+k:13638	Yüksek Lig	ET			0	0	
+k:1562	1.Lig	TH			0	0	
+k:459	Serie C Grup B	IT			0	0	
+k:4889	2.Lig Grup A	SA			0	0	
+k:2	TFF 1. Lig	TR			1	0	
+k:6640	Serie C Grup C	IT			0	0	
+k:594	Premier Lig	EG			0	0	
+k:1164	3. Lig	DE			0	0	
+k:458	Serie C Grup A	IT			0	0	
+k:738	J2 Lig	JP			0	0	
+k:12464	Primera Lig RFEF Grup 1	ES			0	0	
+k:4428	J3 Lig	JP			0	0	
+k:4979	Premier Lig	SL			0	0	
+k:2253	Premier Lig	BW			0	0	
+k:11463	U23 Ulusal Şampiyona	PT			0	0	
+k:3089	Botola 2	MA			0	0	
+k:1734	Premier Lig	IQ			0	0	
+k:5355	U19 PAF Ligi	TR			1	0	
+k:12465	Primera Lig RFEF Grup 2	ES			0	0	
+k:12244	2.Lig Doğu	DZ			0	0	
+k:7592	1.Lig	BF			0	0	
+k:62	TFF 3. Lig 3. Grup	TR			1	0	
+k:928	Championship	nir			0	0	
+k:12467	2. Lig RFEF Grup 2	ES			0	0	
+k:12468	2. Lig RFEF Grup 3	ES			0	0	
+k:12469	2. Lig RFEF Grup 4	ES			0	0	
+k:12470	2. Lig RFEF Grup 5	ES			0	0	
+k:6493	Serie D Grup B	IT			0	0	
+k:474	2.Lig	PT			0	0	
+k:6495	Serie D Grup D	IT			0	0	
+k:60	TFF 3. Lig 1. Grup	TR			1	0	
+k:61	TFF 3. Lig 2. Grup	TR			1	0	
+k:910	Premier Lig	GH			0	0	
+k:6492	Serie D Grup A	IT			0	0	
+k:1708	TFF 2. Lig Beyaz Grup	TR			1	0	
+k:6496	Serie D Grup E	IT			0	0	
+k:6497	Serie D Grup F	IT			0	0	
+k:6498	Serie D Grup G	IT			0	0	
+k:6499	Serie D Grup H	IT			0	0	
+k:6500	Serie D Grup I	IT			0	0	
+k:12466	2. Lig RFEF Grup 1	ES			0	0	
+k:6494	Serie D Grup C	IT			0	0	
+k:527	Persian Gulf Pro Lig	IR			0	0	
+k:9940	2.Lig	RO			0	0	
+k:1749	Premier Lig	MR			0	0	
+k:601	Premiership	nir			0	0	
+k:598	1.Lig	CY			0	0	
+k:1828	1.Lig	AL			0	0	
+k:81	Ligat HaAl	IL			0	0	
+k:4716	V-Lig 2	VN			0	0	
+k:11727	FAW Championship Kuzey	wal			0	0	
+k:8701	Futbol Ligi	JP			0	0	
+k:642	Botola Pro	MA			0	0	
+k:12243	2.Lig Batı	DZ			0	0	
+k:709	V-Lig 1	VN			0	0	
+k:1935	1.Lig	SN			0	0	
+k:5865	Premier Lig	ML			0	0	
+k:6069	Süper Lig	MW			0	0	
+k:11783	Süper Lig 2	GR			0	0	
+k:929	Girabola	AO			0	0	
+k:13999	1.Lig Bölge 2	GH			0	0	
+k:10727	Primavera Şampiyonası 2 Grup A	IT			0	0	
+k:10728	Primavera Şampiyonası 2 Grup B	IT			0	0	
+k:1707	TFF 2. Lig Kırmızı Grup	TR			1	0	
+k:8885	Azadegan Ligi	IR			0	0	
+k:3081	1.Lig	AE			0	0	
+k:6023	1.Lig	ZA			0	0	
+k:906	2.Lig	CY			0	0	
+k:1728	1.Lig	CI			0	0	
+k:13975	1.Lig Bölge 3	GH			0	0	
+k:13844	Premier Lig 2	eng			0	0	
+k:11728	FAW Championship Güney	wal			0	0	
+k:79	1.Lig	RO			0	0	
+k:641	1.Lig	TN			0	0	
+k:13356	Derde Divisie Grup B	NL			0	0	
+k:28	Ekstraklasa	PL			0	0	
+k:11514	Süper Lig Grup A	ZM			0	0	
+k:13355	Derde Divisie Grup A	NL			0	0	
+k:13902	UEFA Gençlik Ligi: Lig Aşaması				0	1	
+k:11515	Süper Lig Grup B	ZM			0	0	
+k:4844	2.Lig Grup A	TN			0	0	
+k:4845	2.Lig Grup B	TN			0	0	
+k:78	Premier Lig	UA			0	0	
+k:739	1.Lig	PL			0	0	
+k:9865	Tweede Divisie	NL			0	0	
+k:7143	Gençler Ligi	AE			0	0	
+k:415	Challenger Pro Lig	BE			0	0	
+k:648	Premier Lig	LB			0	0	
+k:3615	Bölgesel Lig Kuzey Doğu	DE			0	0	
+k:517	Süperlig	AL			0	0	
+k:1751	Ulusal Lig	MM			0	0	
+k:482	Premier Lig 1.Aşama	wal			0	0	
+k:13254	Kadınlar Süper Lig	TR			1	0	
+k:509	FNL	RU			0	0	
+k:5917	Challenge Lig	MT			0	0	
+k:631	Liga Leumit	IL			0	0	
+k:2846	FA Trophy 3.Tur	eng			0	1	
+k:11	Czech Liga	CZ			0	0	
+k:29	NB I	HU			0	0	
+k:637	Arap Körfez Ligi	AE			0	0	
+k:221	Süper Lig	CH			0	0	
+k:486	Premier Lig	AZ			0	0	
+k:2316	Premier Intermediate Lig	nir			0	0	
+k:5461	Ulusal Şampiyona Grup B	PT			0	0	
+k:9974	Premiership Development Lig	nir			0	0	
+k:930	Premier Lig	BD			0	0	
+k:4010	Lig A	BI			0	0	
+k:5879	A1 Ligi	MY			0	0	
+k:5997	U19 Ulusal Şampiyona Grup D	FR			0	0	
+k:1165	Bölgesel Lig Batı	DE			0	0	
+k:530	Süper Lig	MY			0	0	
+k:3616	2.Lig	BG			0	0	
+k:5995	U19 Ulusal Şampiyona Grup B	FR			0	0	
+k:5996	U19 Ulusal Şampiyona Grup C	FR			0	0	
+k:5460	Ulusal Şampiyona Grup A	PT			0	0	
+k:5462	Ulusal Şampiyona Grup C	PT			0	0	
+k:8	1.Lig	AT			0	0	
+k:3614	Bölgesel Lig Güney Batı	DE			0	0	
+k:5994	U19 Ulusal Şampiyona Grup A	FR			0	0	
+k:trk	Türkiye Kupası	TR			0	0	
+k:895	Ligue 3	FR			0	0	
+k:107	1.Lig	sco			0	0	
+k:429	Premier Lig	BA			0	0	
+k:5568	Arap Körfez Reserve Ligi	AE			0	0	
+k:5463	Ulusal Şampiyona Grup D	PT			0	0	
+k:4910	2.Lig	PL			0	0	
+k:658	Profesyonel Lig	OM			0	0	
+k:111	1.HNL	HR			0	0	
+k:109	Süper Lig	SK			0	0	
+k:3613	Bölgesel Lig Bayern	DE			0	0	
+k:108	2.Lig	sco			0	0	
+k:13292	2. NL	HR			0	0	
+k:529	1.Lig	MK			0	0	
+k:8329	Süper Lig	XK			0	0	
+k:13275	1.Mladinska Liga	SI			0	0	
+k:2411	HKFA 1.Lig	HK			0	0	
+k:481	Ulusal Lig	LU			0	0	
+k:14699	HKPL U22 Ligi	HK			0	0	
+k:659	Premier Lig	JO			0	0	
+k:656	Premier Lig	BH			0	0	
+k:4981	1.Lig	RS			0	0	
+k:2026	2.HNL	HR			0	0	
+k:13516	Kadınlar Primera Federasyon Lig	ES			0	0	
+k:5375	3.Lig Grup 4	RO			0	0	
+k:2231	Ulusal Lig 1 Grup A	FR			0	0	
+k:2233	Ulusal Lig 1 Grup C	FR			0	0	
+k:518	1.Lig	DZ			0	0	
+k:13334	Leinster Senior Ligi	IE			0	0	
+k:802	Süper Lig	RS			0	0	
+k:787	Premier Lig	AM			0	0	
+k:13291	3.Lig Grup 8	RO			0	0	
+k:5373	3.Lig Grup 2	RO			0	0	
+k:13350	Ulusal Lig 2 Grup G	FR			0	0	
+k:5537	Gençler U19 Kuzey	PT			0	0	
+k:5538	Gençler U19 Güney	PT			0	0	
+k:14318	1.Lig Bölge 1 Grup B	GH			0	0	
+k:13519	Premier Lig	SC			0	0	
+k:8903	Professional Development Lig	eng			0	0	
+k:86	1.Lig	BG			0	0	
+k:5501	3.Lig Grup B	PT			0	0	
+k:6284	U19 Ligi	HU			0	0	
+k:5372	3.Lig Grup 1	RO			0	0	
+k:5374	3.Lig Grup 3	RO			0	0	
+k:5377	3.Lig Grup 6	RO			0	0	
+k:2232	Ulusal Lig 1 Grup B	FR			0	0	
+k:13307	Ulusal Lig 2 Grup B	FR			0	0	
+k:13345	Ulusal Lig 2 Grup A	FR			0	0	
+k:13346	Ulusal Lig 2 Grup C	FR			0	0	
+k:13347	Ulusal Lig 2 Grup D	FR			0	0	
+k:13348	Ulusal Lig 2 Grup E	FR			0	0	
+k:13349	Ulusal Lig 2 Grup F	FR			0	0	
+k:13351	Ulusal Lig 2 Grup H	FR			0	0	
+k:5549	2.Lig	BH			0	0	
+k:649	Premier Lig	KW			0	0	
+k:100	Bölgesel Lig Kuzey	DE			0	0	
+k:4972	Kadınlar Bundesliga	DE			0	0	
+k:651	1.Lig	AD			0	0	
+k:921	Persha Lig	UA			0	0	
+k:803	1.Lig	ME			0	0	
+k:924	Super League	UZ			0	0	
+k:8059	Erovnuli Liga 2	GE			0	0	
+k:5376	3.Lig Grup 5	RO			0	0	
+k:13306	3.Lig Grup 7	RO			0	0	
+k:14306	1.Lig Bölge 1 Grup A	GH			0	0	
+k:931	Premier Lig	TW			0	0	
+k:13974	UEFA Gençlik Ligi: 3.Tur				0	1	
+k:1265	1.Lig	AZ			0	0	
+k:114	Challenge Lig	CH			0	0	
+k:5500	3.Lig Grup A	PT			0	0	
+k:6015	Kadınlar Kupası 2.Tur	FR			0	1	
+k:6972	1.HNL Gençler	HR			0	0	
+k:14298	U19 Lig 1 Sonbahar	NL			0	0	
+k:5643	3.Lig Grup 1	PL			0	0	
+k:5644	3.Lig Grup 2	PL			0	0	
+k:8433	2.Lig	QA			0	0	
+k:14272	Yıldızlar Kupası Grup Aşaması	QA			0	0	
+k:14708	Premier Lig Uluslararası Kupası: Grup Aşaması				0	1	
+k:237	Premier Lig	BY			0	0	
+k:11032	Erovnuli Liga	GE			0	0	
+k:110	1.SNL	SI			0	0	
+k:4497	K Lig 2	KR			0	0	
+k:4180	NB II	HU			0	0	
+k:14324	Merkezi Gençlik Ligi	PL			0	0	
+k:10059	İmparatoriçe Kupası 2.Tur	JP			0	1	
+k:14006	FA Kupa Son 32 Turu	MT			0	1	
+k:1730	GFA Ligi	GM			0	0	
+k:2865	Eyalet Kupası 8.Tur	IL			0	1	
+k:416	1.Lig	DK			0	0	
+k:12923	Bölgesel Ligler Ulusal Lig	NZ			0	0	
+k:6120	2.Lig	MK			0	0	
+k:5646	3.Lig Grup 4	PL			0	0	
+k:4958	U19 Ligi	SK			0	0	
+k:13894	3.Lig Merkez	TH			0	0	
+k:650	Yıldızlar Ligi	QA			0	0	
+k:639	Premier Lig	HK			0	0	
+k:14685	Kadınlar Serie B	IT			0	0	
+k:5914	Kadınlar Elit Ligi	DK			0	0	
+k:4237	Reserve Prime Lig	SG			0	0	
+k:5645	3.Lig Grup 3	PL			0	0	
+k:8945	Kadınlar Süper Lig	BE			0	0	
+k:13890	3.Lig Batı	TH			0	0	
+k:10445	PFL	PH			0	0	
+k:4630	Lig Kupası 1.Tur	TH			0	1	
+k:531	Ulusal Lig	MD			0	0	
+k:6540	Kadınlar Serie A	IT			0	0	
+k:13972	Premeir Lig 2.Aşama İlk 6	MT			0	0	
+k:5189	2.Lig	ME			0	0	
+k:13839	U19 Bundesliga Grup E	DE			0	0	
+k:13843	U19 Bundesliga Grup B	DE			0	0	
+k:13892	3.Lig Kuzey	TH			0	0	
+k:13895	3.Lig Kuzeydoğu	TH			0	0	
+k:4797	1.Lig	JO			0	0	
+k:1750	Moçambola	MZ			0	0	
+k:5906	U19 Ligi	DK			0	0	
+k:903	FNL	CZ			0	0	
+k:1755	Premier Lig Apertura	NI			0	0	
+k:14693	1. Lig	OM			0	0	
+k:13370	Kadınlar Primera A 2. Aşama	AR			0	0	
+k:13973	Premier Lig 2.Aşama Son 6	MT			0	0	
+k:14240	U19 Bundesliga Grup I	DE			0	0	
+k:13891	3.Lig Doğu	TH			0	0	
+k:12930	FA Kupası Son 32 Turu	TH			0	1	
+k:3676	K Lig 1 Şampiyonluk Turu	KR			0	1	
+k:3677	K Lig 1 Küme Düşme Turu	KR			0	1	
+k:898	1.Lig	BY			0	0	
+k:13264	NB III Güneybatı	HU			0	0	
+k:5164	Druha Ligi Grup B	UA			0	0	
+k:6461	1.Lig Classic Grup 2	CH			0	0	
+k:6462	1.Lig Classic Grup 3	CH			0	0	
+k:13835	U19 Bundesliga Grup H	DE			0	0	
+k:13836	U19 Bundesliga Grup D	DE			0	0	
+k:13838	U19 Bundesliga Grup C	DE			0	0	
+k:13840	U19 Bundesliga Grup F	DE			0	0	
+k:13842	U19 Bundesliga Grup A	DE			0	0	
+k:5592	Kadınlar 1.Ligi	PT			0	0	
+k:10645	Federasyon Kupası Grup A	BD			0	0	
+k:12967	FIFA: Kadınlar DK Kıtalararası Play-Off Yarı Final				0	1	
+k:13947	Hazırlık: Ülkeler U23 Kadınlar 				0	1	
+k:10646	Federasyon Kupası Grup B	BD			0	0	
+k:8841	1.Lig	KW			0	0	
+k:6459	1.Lig Promotion	CH			0	0	
+k:1880	Regionalliga Batı	AT			0	0	
+k:13262	NB III Kuzeybatı	HU			0	0	
+k:13263	NB III Güneydoğu	HU			0	0	
+k:5163	Druha Ligi Grup A	UA			0	0	
+k:6460	1.Lig Classic Grup 1	CH			0	0	
+k:2896	Kupa 4.Tur	nir			0	1	
+k:13837	U19 Bundesliga Grup G	DE			0	0	
+k:2906	Lig Kupası 2.Tur	nir			0	1	
+k:5543	Kupa Son 16 Turu	PL			0	1	
+k:7751	Sultan Kupası Son 16 Turu	OM			0	1	
+k:2627	DBU Kupası Çeyrek Final	DK			0	1	
+k:2696	Kupa Son 16 Turu	CH			0	1	
+k:2746	Kupa Son 16 Turu	AZ			0	1	
+k:3171	Kupa Ön Eleme Turu	ZA			0	1	
+k:6523	Kupa Primavera 2.Tur	IT			0	1	
+k:14287	Kupa Lig Aşaması	GR			0	0	
+k:9058	Kupa Son 16 Turu	RS			0	1	
+k:2588	Kupa Son 16 Turu	BE			0	1	
+k:14628	LFFP Kupası Grup Aşaması	FR			0	0	
+k:9167	İmparatoriçe Kupası 3.Tur	JP			0	1	
+k:3204	İmparatorluk Kupası 4.Tur	JP			0	1	
+k:2824	Welsh Kupası 4.Tur	wal			0	1	
+k:7086	Kupa Son 16 Turu	BG			0	1	
+k:14655	Kadınlar SWPL 1	sco			0	0	
+k:6340	Kupa Son 16 Turu	LU			0	1	
+k:3312	Sultan Kupası Çeyrek Final	OM			0	1	
+k:12165	Kral Kupası Son 16 Turu	BH			0	1	
+k:12527	De La Reina Kupası Son 16 Turu	ES			0	1	
+k:11924	Kadınlar Kupası Son 16 Turu	IT			0	1	
+k:927	2.SNL	SI			0	0	
+k:225	Premier Lig	SG			0	0	
+k:13482	WE Ligi Kadınlar	JP			0	0	
+k:14222	U21 Ligi Apertura	MX			0	0	
+k:13261	NB III Kuzeydoğu	HU			0	0	
+k:2950	FA Kupa Ön Eleme Turu	MT			0	1	
+k:14192	Dünya Kupası U17: Grup I				0	1	
+k:14193	Dünya Kupası U17: Grup J				0	1	
+k:14195	Dünya Kupası U17: Grup L				0	1	
+k:12204	Primera B Yükselme Play Off 1.Tur	CL			0	1	
+k:13906	U19 Lig Apertura	MX			0	0	
+k:12493	Avrupa U19 Şampiyonası Kadınlar: 1.Eleme Turu Lig B Grup 4				0	1	
+k:12492	Avrupa U19 Şampiyonası Kadınlar: 1.Eleme Turu Lig B Grup 3				0	1	
+k:12484	Avrupa U19 Şampiyonası Kadınlar: 1.Eleme Turu Lig A Grup 2				0	1	
+k:12485	Avrupa U19 Şampiyonası Kadınlar: 1.Eleme Turu Lig A Grup 3				0	1	
+k:12490	Avrupa U19 Şampiyonası Kadınlar: 1.Eleme Turu Lig B Grup 1				0	1	
+k:12866	Avrupa U17 Şampiyonası Kadınlar: 1.Eleme Turu Lig A Grup 7				0	1	
+k:5550	Reserve Pro Lig	BE			0	0	
+k:12483	Avrupa U19 Şampiyonası Kadınlar: 1.Eleme Turu Lig A Grup 1				0	1	
+k:12488	Avrupa U19 Şampiyonası Kadınlar: 1.Eleme Turu Lig A Grup 6				0	1	
+k:12489	Avrupa U19 Şampiyonası Kadınlar: 1.Eleme Turu Lig A Grup 7				0	1	
+k:12486	Avrupa U19 Şampiyonası Kadınlar: 1.Eleme Turu Lig A Grup 4				0	1	
+k:12494	Avrupa U19 Şampiyonası Kadınlar: 1.Eleme Turu Lig B Grup 5				0	1	
+k:13856	AFC: ASEAN Kulüpler Şampiyonası Grup A				0	1	
+k:13857	AFC: ASEAN Kulüpler Şampiyonası Grup B				0	1	
+k:13592	Championship Kadınlar	eng			0	0	
+k:13295	Lig 1 - B Grubu	MD			0	0	
+k:5852	1.Lig U19	CZ			0	0	
+k:7111	Kadınlar Ligi	AT			0	0	
+k:13893	3.Lig Güney	TH			0	0	
+k:14621	Premier Lig Kupası Grup J	eng			0	0	
+k:1498	Superettan Play-Off 2/3	SE			0	1	
+k:9103	Kupa Son 16 Turu	SI			0	1	
+k:12455	Kupa Son 16 Turu	JO			0	1	
+k:6472	Kadınlar Ulusal Ligi A	CH			0	0	
+k:6259	Kadınlar NB I	HU			0	0	
+k:2198	Dünya Kupası U17: Grup A				0	1	
+k:2199	Dünya Kupası U17: Grup B				0	1	
+k:2200	Dünya Kupası U17: Grup C				0	1	
+k:6913	Primera C Yükselme Play Off Yarı Final	AR			0	1	
+k:2202	Dünya Kupası U17: Grup E				0	1	
+k:2203	Dünya Kupası U17: Grup F				0	1	
+k:14191	Dünya Kupası U17: Grup H				0	1	
+k:10000	Premier Lig Kupası Grup C	eng			0	0	
+k:10002	Premier Lig Kupası Grup E	eng			0	0	
+k:10003	Premier Lig Kupası Grup F	eng			0	0	
+k:4311	Körfez Kulüpler Şampiyonlar Ligi: Grup A				0	1	
+k:4312	Körfez Kulüpler Şampiyonlar Ligi: Grup B				0	1	
+k:4313	Körfez Kulüpler Şampiyonlar Ligi: Grup C				0	1	
+k:14344	Championship Çeyrek Final	AU			0	1	
+k:7688	Premier Lig Apertura Yarı Final	NI			0	1	
+k:2897	Kupa 5.Tur	nir			0	1	
+k:9111	PFL Küme Düşme Play Out	UZ			0	1	
+k:7794	Serie C Kupası Çeyrek Final	IT			0	1	
+k:8558	Erovnuli Liga Yükselme-Düşme Play Off	GE			0	1	
+k:10206	Serie D Kupası Çeyrek Final	IT			0	1	
+k:4986	DFB Gençler Kupası Çeyrek Final	DE			0	1	
+k:9168	İmparatoriçe Kupası Çeyrek Final	JP			0	1	
+k:2908	Lig Kupası Çeyrek Final	nir			0	1	
+k:3017	Kupa Çeyrek Final	JO			0	1	
+k:14390	Kupa Play Off Turu	GR			0	1	
+k:3205	İmparatorluk Kupası Çeyrek Final	JP			0	1	
+k:4960	3.Lig Batı	SK			0	0	
+k:10001	Premier Lig Kupası Grup D	eng			0	0	
+k:13861	Premier Lig Kupası Grup I	eng			0	0	
+k:9999	Premier Lig Kupası Grup B	eng			0	0	
+k:10004	Premier Lig Kupası Grup G	eng			0	0	
+k:9998	Premier Lig Kupası Grup A	eng			0	0	
+k:10005	Premier Lig Kupası Grup H	eng			0	0	
+k:3274	Kupa Çeyrek Final	ME			0	1	
+k:2221	Emir Kupası Çeyrek Final	KW			0	1	
+k:13294	Lig 1 - A Grubu	MD			0	0	
+k:12917	Kupa Grup B	RO			0	0	
+k:12918	Kupa Grup C	RO			0	0	
+k:12916	Kupa Grup A	RO			0	0	
+k:12919	Kupa Grup D	RO			0	0	
+k:14303	Championship Grup C	AU			0	0	
+k:3374	Lig Kupası Yarı Final	ZA			0	1	
+k:11810	1.Lig Play-Off 3/4	SE			0	1	
+k:11736	3.Lig CFL A	CZ			0	0	
+k:14727	Veliaht Prens Kupası Grup C	KW			0	0	
+k:10861	1.Lig Play Off 2/3	NO			0	1	
+k:14302	Championship Grup B	AU			0	0	
+k:6123	Ascenso MX Apertura Final	MX			0	1	
+k:1512	Premium Lig Yükselme/Küme Düşme Play Off 1/2	EE			0	1	
+k:2552	Esiliiga A Yükselme/Küme Düşme Play Off 2/3	EE			0	1	
+k:13171	Kupa Premier Lig Yolu Grup C	RU			0	0	
+k:13172	Kupa Premier Lig Yolu Grup D	RU			0	0	
+k:14729	Lig Kupası Grup A	ID			0	0	
+k:14730	Lig Kupası Grup B	ID			0	0	
+k:14731	Lig Kupası Grup C	ID			0	0	
+k:14734	Lig Kupası Grup F	ID			0	0	
+k:14735	Lig Kupası Grup G	ID			0	0	
+k:14737	Lig Kupası Grup I	ID			0	0	
+k:3959	Primera B Clausura Final	CO			0	1	
+k:3281	Kupa Yarı Final	UZ			0	1	
+k:13169	Kupa Premier Lig Yolu Grup A	RU			0	0	
+k:13170	Kupa Premier Lig Yolu Grup B	RU			0	0	
+k:14732	Lig Kupası Grup D	ID			0	0	
+k:14733	Lig Kupası Grup E	ID			0	0	
+k:14736	Lig Kupası Grup H	ID			0	0	
+k:14738	Lig Kupası Grup J	ID			0	0	
+k:14739	Lig Kupası Grup K	ID			0	0	
+k:14740	Lig Kupası Grup L	ID			0	0	
+k:3322	Kupa Yarı Final	VE			0	1	
+k:10204	Serie D Kupası Son 16 Turu	IT			0	1	
+k:14100	2. Lig	IQ			0	0	
+k:12836	Kupa Yarı Final	UY			0	1	
+k:10860	Premier Lig Apertura Ön Eleme Play Off	NI			0	1	
+k:12615	Lig Kupası Grup B	EG			0	0	
+k:1801	Premier Lig Play Off / Out	BY			0	1	
+k:12614	Lig Kupası Grup A	EG			0	0	
+k:12616	Lig Kupası Grup C	EG			0	0	
+k:13512	Lig Kupası Grup D	EG			0	0	
+k:7647	K Lig 2 Yükselme Yarı Final	KR			0	1	
+k:14349	Championship Yarı Final	AU			0	1	
+k:12928	Primera B Yükselme Play Off Final	CO			0	1	
+k:2205	Primera C Yükselme Play Off Final	AR			0	1	
+k:4496	K Lig 1 Yükselme/Küme Düşme Play Off 1/2	KR			0	1	
+k:2889	Kupa 2.Tur	CY			0	1	
+k:14595	Kadınlar Süper Lig Grup 1	ZA			0	0	
+k:1504	Dünya Kupası U17: Yarı Final				0	1	
+k:65	Hazırlık: Ülkeler				0	1	
+k:2060	Premier Lig Apertura Final	NI			0	1	
+k:14421	AFC: Katar - BAE Süper Shield				0	1	
+k:134	Eliteserien Play Off 1/2 Final	NO			0	1	
+k:12948	Süper Kupa Yarı Final	SA			0	1	
+k:9169	İmparatoriçe Kupası Yarı Final	JP			0	1	
+k:2222	Emir Kupası Yarı Final	KW			0	1	
+k:11433	Santa Fe Kupası Final	AR			0	1	
+k:9011	USL Final	US			0	1	
+k:6312	A Ligi Play Off/Out	LT			0	1	
+k:11791	Premier Lig Final	CA			0	1	
+k:8839	Veliaht Prens Kupası Grup B	KW			0	0	
+k:829	Copa Sudamericana: Final				0	1	
+k:5823	Eliteserien Play Off 1/2 1.Tur	NO			0	1	
+k:11831	1.Lig Play Out	CN			0	1	
+k:13950	Premier Lig Clausura Quadrangular Grup B	VE			0	0	
+k:8838	Veliaht Prens Kupası Grup A	KW			0	0	
+k:6792	Kadınlar FA Kupası 1.Tur	eng			0	1	
+k:14341	Kadınlar Play-off 1/2	SE			0	1	
+k:9899	EFL Trophy Kuzey Grup A	eng			0	0	
+k:9903	EFL Trophy Kuzey Grup E	eng			0	0	
+k:9907	EFL Trophy Güney Grup A	eng			0	0	
+k:7558	Kupa Son 16 Turu	SK			0	1	
+k:9905	EFL Trophy Kuzey Grup G	eng			0	0	
+k:3971	Kupa Çeyrek Final	CL			0	1	
+k:12946	De La Reina Kupası 3. Tur	ES			0	1	
+k:5405	Kupa Son 16 Turu	MK			0	1	
+k:13492	Profesyonel Lig Kupası Final	BO			0	1	
+k:11843	Kupa Üçüncülük Maçı	PY			0	0	
+k:565	Copa Libertadores: Final				0	1	
+k:4829	Premier Lig Şampiyonluk Yarı Final	UY			0	1	
+k:14742	Eliteserien Play Off 1/2 2.Tur	NO			0	1	
+k:1765	Süper Kupa	AE			0	0	
+k:6793	Kadınlar FA Kupası 2.Tur	eng			0	1	
+k:9694	Premier Lig Clausura Final	VE			0	1	
+k:7332	Kupa 4.Tur	SK			0	1	
+k:14745	Baltık Kupası (K): Final				0	1	
+k:14744	Baltık Kupası (K): Üçüncülük Maçı				0	1	
+k:7151	Kupa Son 16 Turu	CZ			0	1	
+k:8071	HR Nogometni Kupası Son 16 Turu	HR			0	1	
+k:3323	Kupa Final	VE			0	1	
+k:3015	Kupa Final	AR			0	1	
+k:7140	Kupa Son 16 Turu	BY			0	1	
+k:7648	K Lig 2 Yükselme Final	KR			0	1	
+k:14749	Eliteserien Play Off 1/2 3.Tur	NO			0	1	
+k:3088	FA Kupası Final	CN			0	1	
+k:3148	Kupa Final	BR			0	1	
+k:12837	Kupa Final	UY			0	1	
+k:11629	Kupa Final	PY			0	1	
+k:11879	FIFA Kıtalararası Kupa: 2. Tur				0	1	
+k:3282	Kupa Final	UZ			0	1	
+k:11787	Kupa Final	EC			0	1	
+k:14359	Championship Final	AU			0	1	
+k:13989	FIFA Kıtalararası Kupa: Play-off				0	1	
+k:12950	Süper Kupa	PY			0	0	
+k:2832	David Kipiani Kupası Final	GE			0	1	
+k:14763	FIFA: Kadınlar Şampiyonlar Kupası 2.Tur				0	1	
+k:3375	Lig Kupası Final	ZA			0	1	
+k:1506	Dünya Kupası U17: Final				0	1	
+k:1505	Dünya Kupası U17: Üçüncülük Maçı				0	1	
+k:2666	Lig Kupası Final	sco			0	1	
+k:13496	Premier Lig 2. Aşama Final	AR			0	1	
+k:12933	Bölgesel Ligler Şampiyona Final	NZ			0	1	
+k:3973	Kupa Final	CL			0	1	
+k:3222	Kupa Final	QA			0	1	
+k:10581	Premier Lig Copa Libertadores Play Off	CL			0	1	
+k:2569	FIFA Kıtalararası Kupa: Final				0	1	
+k:4306	Süper Kupa	BH			0	0	
+k:5245	MLS Kupası Final	US			0	1	
+k:14009	AFC: Katar - BAE Challenge Kupası				0	1	
+k:9018	Kadınlar Primera A Libertadores Kupası Play Off	AR			0	1	
+k:12925	Trofeo de Campeones Final	AR			0	1	
+k:13639	AFC: Katar - BAE Süper Kupa				0	1	
+k:837	Primera Lig Apertura Final	SV			0	1	
+k:13520	Süper Kupa Final	IT			0	1	
+k:12949	Süper Kupa Final	SA			0	1	
+t:1602	TFF Kadınlar 1. Lig	TR			1	0	
+t:1001	TFF Kadınlar 2. Lig	TR			1	0	
